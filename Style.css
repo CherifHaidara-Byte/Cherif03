@@ -1,0 +1,220 @@
+/* ========================= */
+/* ANIMATIONS GENERALES */
+/* ========================= */
+.image{
+    width: 100px;
+}
+.hidden{
+    opacity:0;
+    transform:translateY(50px);
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+    transition:all .8s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.container{
+    animation:fadeIn 1s ease;
+}
+
+/* ========================= */
+/* TITRE */
+/* ========================= */
+
+h1{
+    min-height:50px;
+    letter-spacing:1px;
+}
+
+/* ========================= */
+/* CARTES */
+/* ========================= */
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:.4s;
+    border-left:5px solid #2563eb;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+/* ========================= */
+/* COMPETENCES */
+/* ========================= */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#eff6ff;
+    color:#1e3a8a;
+    padding:15px;
+    text-align:center;
+    border-radius:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:scale(1.08);
+    background:#2563eb;
+    color:white;
+}
+
+/* ========================= */
+/* LANGUES */
+/* ========================= */
+
+.progress-item{
+    margin-bottom:20px;
+}
+
+.progress-item span{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.progress-bar{
+    width:100%;
+    height:12px;
+    background:#e5e7eb;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.progress{
+    height:100%;
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
+    border-radius:50px;
+    transition:width 2s ease-in-out;
+}
+
+/* ========================= */
+/* INTERETS */
+/* ========================= */
+
+.interests{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+}
+
+.interest{
+    background:#eff6ff;
+    padding:15px;
+    text-align:center;
+    border-radius:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.interest:hover{
+    transform:translateY(-5px);
+    background:#2563eb;
+    color:white;
+}
+
+/* ========================= */
+/* RESEAUX */
+/* ========================= */
+
+.socials{
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.socials a{
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,.15);
+    padding:12px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.socials a:hover{
+    background:white;
+    color:#2563eb;
+}
+
+/* ========================= */
+/* PHOTO */
+/* ========================= */
+
+.photo-container{
+    transition:.5s;
+}
+
+.photo-container:hover{
+    transform:scale(1.05);
+}
+
+.photo-container img{
+    transition:.5s;
+}
+
+.photo-container:hover img{
+    transform:scale(1.1);
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:992px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar,
+    .content{
+        width:100%;
+    }
+}
+
+@media(max-width:576px){
+
+    .content{
+        padding:25px;
+    }
+
+    .sidebar{
+        padding:25px;
+    }
+
+    .photo-container{
+        width:150px;
+        height:150px;
+    }
+
+    h1{
+        font-size:24px;
+    }
+}
